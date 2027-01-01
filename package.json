@@ -5,6 +5,9 @@
   "description": "Still — A moment of calm. Anytime. Offline-first breathing and relaxation web app powered by a drift-free, hardware-clocked timing engine.",
   "license": "MIT",
   "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/JOHNSURI1/still.git"
